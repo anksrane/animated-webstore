@@ -1,33 +1,40 @@
-# Animated Webstore
+# Animated Webstore – Interactive 3D & Animation Experience
 
-Website to Demonstrate animation of three js, gsap.
+An interactive web experience built with React.js, Three.js and GSAP, showcasing immersive 3D visuals, scroll-driven animations and modern frontend motion design.
 
 ## 📌 Project Overview
 
-Aadrila AI is a company website designed to establish an online presence and present company-related information through a modern and engaging user interface.
+Animated Webstore is a frontend animation showcase created to explore and demonstrate advanced web animation techniques using Three.js and GSAP.
 
-The website focuses on a clean layout, interactive visual elements, and responsive design to provide a smooth browsing experience across different devices.
+The project combines interactive 3D elements, animated text transitions, scroll-based transformations and visually engaging sections to create a dynamic browsing experience.
+
+It focuses on exploring the possibilities of modern frontend technologies to build immersive, interactive and visually rich web interfaces.
 
 ## 🚀 Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| React.js | Frontend development |
-| Tailwind CSS | Styling and responsive layouts |
-| Framer Motion | UI animations |
-| React Router DOM | Client-side routing |
+| React.js | Component-based frontend development |
+| JavaScript (ES6+) | Application logic and interactivity |
+| Three.js | 3D graphics and interactive visual elements |
+| GSAP | Advanced animations and motion effects |
+| CSS3 | Custom styling and visual effects |
 | Vite | Development server and build tooling |
+| ESLint | Code quality and consistency |
 
-## ✨ Key Highlights
+## ✨ Key Features
 
-- Component-based architecture using React.js.
-- Responsive user interface.
-- Utility-first styling with Tailwind CSS.
-- Animated UI interactions.
-- Interactive content presentation.
-- Reusable React components.
+- Interactive 3D elements using Three.js.
+- Scroll-driven 3D object rotation and transformations.
+- Advanced animations and transitions using GSAP.
+- Animated text and word-flow effects.
+- Custom loading screen with video animation.
+- Interactive and visually engaging content sections.
+- Reusable React components and custom hooks.
+- Responsive frontend experience.
 
 ## 🌐 Live Demo
+
 **Visit Website:** [Animated Webstore](https://animated-webstore.vercel.app/)
 
 ## 📂 Project Structure
@@ -60,8 +67,8 @@ animated-webstore/
 │   │   ├── MainLoading.css
 │   │   └── MainLoading.jsx
 │   ├── hooks/
-│   │   ├── useGsapWordsFlow copy.js
-│   │   └── useGsapWordsFlow.js
+│   │   ├── useGsapWordsFlow.js
+│   │   └── useGsapWordsFlow copy.js
 │   ├── App.css
 │   ├── App.jsx
 │   ├── index.css
@@ -134,10 +141,11 @@ npm run lint
 
 ## 🛠️ Future Improvements
 
-- Further performance optimization.
-- Accessibility improvements.
-- Enhanced SEO optimization.
-- Additional interactive UI elements.
+- Optimize 3D rendering and animation performance.
+- Improve responsiveness across different screen sizes.
+- Enhance accessibility and reduced-motion support.
+- Further optimize loading and animation experiences.
+- Explore additional interactive 3D experiences.
 
 ## 👨‍💻 Author
 
